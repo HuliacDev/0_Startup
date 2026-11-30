@@ -4,6 +4,13 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-11-30 16:14] Claude → Antigravity · CHANGELOG.md를 새 프로젝트용 빈 틀로 (chore/changelog-empty-template)
+- 요청: TODO처럼 CHANGELOG도 새 프로젝트가 쓸 수 있게 비워 두기.
+- 변경: CHANGELOG.md 날짜 섹션 삭제(머리말과 `## [Unreleased]` 만 남김), README 복사 목록에 CHANGELOG.md 추가(여덟 개 → 아홉 개). 0_Startup 자체 변경은 CHANGELOG 대신 커밋·PR·이 파일로 남긴다(공통 규칙 예외로 추가).
+- Claude 확인: 남은 CHANGELOG.md가 changelog 스킬의 새 파일 틀(머리말 + `[Unreleased]`)과 같은 구성인지 확인.
+- agy (gemini-4-argon-high, 1묶음):
+  - 빈 틀 형식·삭제 범위, README 복사 목록 일관성 → 통과
+
 ### [2026-11-30 16:10] Claude → Antigravity · TODO.md를 새 프로젝트용 빈 틀로 (chore/todo-empty-template)
 - 요청: 0_Startup의 TODO는 앞으로 새로 만들 프로젝트의 할 일을 적도록 비워 두기.
 - 변경: TODO.md 완료 항목 삭제(머리 안내와 세 칸만 남김), README 복사 목록에 TODO.md 추가(일곱 개 → 여덟 개). 0_Startup 자체 작업은 TODO 대신 커밋·PR·이 파일로 남긴다(공통 규칙 예외로 추가).
