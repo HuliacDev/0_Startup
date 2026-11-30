@@ -72,7 +72,8 @@ Packages/packages-lock.json linguist-generated
 
 # Binary files: stored as normal git binaries (no Git LFS).
 # Only files over 100MB (GitHub's per-file limit) go to Git LFS. Track each one by path,
-# e.g. `git lfs track "Assets/StreamingAssets/Video/big.mp4"` or add `<path> lfs` below.
+# e.g. `git lfs track "Assets/StreamingAssets/Video/big.mp4"`, or add `<path> lfs` at the end of this file
+# so no earlier rule overrides it.
 *.cubemap               binary
 *.unitypackage          binary
 
@@ -146,7 +147,6 @@ Packages/packages-lock.json linguist-generated
 *.zip                   binary
 
 # Compiled Dynamic Library
-# DLLs stay out of LFS: GitHub "Download ZIP" ships LFS pointers, which breaks NuGet/DOTween assemblies
 *.dll                   binary
 *.pdb                   binary
 *.so                    binary
@@ -172,11 +172,3 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
-
-# Third-party files stay out of LFS so GitHub "Download ZIP" ships the real files
-Assets/Packages/**/*.png                !filter binary
-Assets/Plugins/**/*.png                 !filter binary
-Assets/Plugins/**/*.jpg                 !filter binary
-Assets/TextMesh[[:space:]]Pro/**/*.png  !filter binary
-Assets/TextMesh[[:space:]]Pro/**/*.ttf  !filter binary
-Assets/TextMesh[[:space:]]Pro/**/*.pdf  !filter binary
