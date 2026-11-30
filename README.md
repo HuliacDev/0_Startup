@@ -55,7 +55,7 @@ Packages/
 - 준비물: Unity 2022.3.62f3, Git(일부 패키지를 Git 주소로 받습니다)
 - 템플릿 폴더: `git clone https://github.com/HuliacDev/0_Startup.git` 으로 한 번 받아 두고, 이 폴더에서는 작업하지 않습니다. 새 프로젝트를 시작하기 전에 `git pull` 로 최신으로 맞춥니다(Code > Download ZIP으로 받은 폴더는 다시 받아야 최신이 됩니다).
 - 새 프로젝트 시작: 새 프로젝트는 템플릿의 git 기록 없이 시작합니다.
-  1. 템플릿 폴더에서 `Assets/`, `Packages/`, `ProjectSettings/`, `.gitignore`, `.gitattributes`(큰 이미지·영상은 Git LFS로, DLL·서드파티 파일은 일반 파일로 저장하는 규칙), `CLAUDE.md`, `README.project.md` 일곱 개만 새 폴더로 복사합니다. `Library`, `.git` 등 나머지는 복사하지 않습니다.
+  1. 템플릿 폴더에서 `Assets/`, `Packages/`, `ProjectSettings/`, `.gitignore`, `.gitattributes`(이미지·영상·DLL 같은 바이너리를 일반 git 파일로 저장하는 규칙. 100MB 넘는 파일만 그 경로를 Git LFS로 올림), `CLAUDE.md`, `README.project.md` 일곱 개만 새 폴더로 복사합니다. `Library`, `.git` 등 나머지는 복사하지 않습니다.
   2. Unity Hub의 **Add > Add project from disk** 로 새 폴더를 엽니다. 처음 한 번은 패키지를 받느라 몇 분 걸립니다.
   3. **Edit > Project Settings > Player** 의 **Product Name** 을 새 프로젝트 이름으로 바꿉니다. 앱 로그 폴더와 PlayerPrefs 위치가 Company Name·Product Name으로 정해지므로, 그대로 두면 같은 PC의 다른 앱과 섞입니다.
   4. `README.project.md` 의 이름을 `README.md` 로 바꾸고 칸을 채웁니다. Unity 버전을 올리면 README의 Unity 버전도 함께 고칩니다.
