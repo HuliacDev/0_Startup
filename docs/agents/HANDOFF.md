@@ -4,6 +4,14 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-11-30 15:42] Claude → Antigravity · .gitattributes 100MB 초과만 LFS (chore/lfs-over-100mb-only)
+- 요청: LFS 무료 한도 때문에 100MB 넘는 파일만 LFS로 올리고 나머지는 일반 git으로.
+- 변경: 확장자 규칙 72개를 `lfs` → `binary`, 100MB 초과 파일은 경로로 파일 끝에 추가하라는 주석, LFS 시절 서드파티 `!filter` 예외와 DLL 주석 삭제, README 한 줄 수정.
+- Claude 확인: 템플릿의 LFS 파일 0개, 새 clone 뒤 status 0, `*.png` 의 filter 속성 없음.
+- agy (gemini-4-argon-high, 1묶음):
+  - binary 규칙 문법·줄바꿈 → 통과
+  - 매크로·예외 규칙·문구 → 지적: 서드파티 `!filter binary` 6줄이 중복이고 나중의 `<path> lfs` 를 무효로 할 수 있음, DLL 주석이 옛 기준 → 고침, 재검증(11-30) 통과
+
 ### [2026-11-24 13:00] Claude → Antigravity + 서브에이전트 · HuliacDev Template 26.11.24-1 반영 (chore/template-26.11.24-1)
 - 요청: 0_Startup의 Template을 26.11.24-1로 올리기.
 - 변경: `packages-lock.json` 고정 커밋 4725077 → e54925e(26.11.24-1), Player Settings Version 26.11.24, TODO. Breaking·설정 키 변경 없음. 영상 반복을 쓰는 코드가 없어 관람객·운영자에게 보이는 변화가 없으므로 CHANGELOG는 그대로.
