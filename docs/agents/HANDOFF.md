@@ -4,6 +4,13 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-11-30 16:10] Claude → Antigravity · TODO.md를 새 프로젝트용 빈 틀로 (chore/todo-empty-template)
+- 요청: 0_Startup의 TODO는 앞으로 새로 만들 프로젝트의 할 일을 적도록 비워 두기.
+- 변경: TODO.md 완료 항목 삭제(머리 안내와 세 칸만 남김), README 복사 목록에 TODO.md 추가(일곱 개 → 여덟 개). 0_Startup 자체 작업은 TODO 대신 커밋·PR·이 파일로 남긴다(공통 규칙 예외로 추가).
+- Claude 확인: 남은 TODO.md 11줄이 머리 안내와 세 칸뿐인지, README에 다른 복사 안내가 없는지 확인.
+- agy (gemini-4-argon-high, 1묶음):
+  - 빈 틀 구성·삭제 범위, README 복사 목록 일관성 → 통과
+
 ### [2026-11-30 15:42] Claude → Antigravity · .gitattributes 100MB 초과만 LFS (chore/lfs-over-100mb-only)
 - 요청: LFS 무료 한도 때문에 100MB 넘는 파일만 LFS로 올리고 나머지는 일반 git으로.
 - 변경: 확장자 규칙 72개를 `lfs` → `binary`, 100MB 초과 파일은 경로로 파일 끝에 추가하라는 주석, LFS 시절 서드파티 `!filter` 예외와 DLL 주석 삭제, README 한 줄 수정.
