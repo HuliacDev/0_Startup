@@ -4,6 +4,14 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-01 15:25] Claude → Antigravity · .gitignore에 IDE·OS 생성 파일 추가 (chore/gitignore-ide-os-files)
+- 요청: Rider 외 IDE·OS가 만드는 파일 중 빠진 것을 .gitignore에 넣기.
+- 변경: `.vscode/`, `*.code-workspace`, `.cursor/`, `.cursorignore`, `.windsurf/` 와 OS 생성 파일(`[Tt]humbs.db`, `[Dd]esktop.ini`, `.DS_Store`) 추가.
+- Claude 확인: `git ls-files -ci --exclude-standard` 로 0_Startup에서 새로 무시되는 추적 파일 0. `git check-ignore --no-index` 로 하위 경로·디렉터리 패턴 동작 확인.
+- agy (gemini-4-neon-high, 1묶음):
+  - 패턴 문법(디렉터리·대소문자) → 지적: `Thumbs.db` 가 대소문자 구분 환경에서 소문자를 놓침 → 고침(`[Tt]humbs.db`)
+  - Unity 커밋 대상(Assets·.meta·ProjectSettings·Packages·`.vsconfig`) 오무시 위험 → 통과
+
 ### [2026-11-30 16:14] Claude → Antigravity · CHANGELOG.md를 새 프로젝트용 빈 틀로 (chore/changelog-empty-template)
 - 요청: TODO처럼 CHANGELOG도 새 프로젝트가 쓸 수 있게 비워 두기.
 - 변경: CHANGELOG.md 날짜 섹션 삭제(머리말과 `## [Unreleased]` 만 남김), README 복사 목록에 CHANGELOG.md 추가(여덟 개 → 아홉 개). 0_Startup 자체 변경은 CHANGELOG 대신 커밋·PR·이 파일로 남긴다(공통 규칙 예외로 추가).

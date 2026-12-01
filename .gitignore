@@ -108,6 +108,11 @@ InitTestScene*.unity*
 
 # IDE and tool directories
 .idea/
+.vscode/
+*.code-workspace
+.cursor/
+.cursorignore
+.windsurf/
 .claude/
 
 # Agent rules and skills are shared from Google Drive (AgentSync), not versioned per project
@@ -127,3 +132,8 @@ InitTestScene*.unity*
 
 # Unity directory monitor sync temp files
 ~UnityDirMonSyncFile~*
+
+# OS generated files
+[Tt]humbs.db
+[Dd]esktop.ini
+.DS_Store
