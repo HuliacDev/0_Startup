@@ -65,5 +65,5 @@ Packages/
 - 빌드: `Build > Windows Build` 가 Windows 빌드를 `Build/` 에 만들고, 버전 관리용 zip을 빌드 보관 폴더의 `<프로젝트 폴더 이름>/<YYMMDD>-<N>/` 에 보관하고(빌드마다 새 폴더), 현장 PC로 옮길 빌드를 복사 폴더의 `<프로젝트 폴더 이름>/` 에 복사합니다(복사할지는 '빌드 뒤 복사' 설정, 기본은 매번 묻기. 비운 뒤 최신 빌드만 둠). 두 폴더는 팀원·PC마다 다르므로 각자 `Edit > Preferences > HuliacDev Build`(또는 `Build > Setting`)에서 정하며, 처음 빌드할 때 정해져 있지 않으면 설정을 열지 묻습니다.
 - 서버 로그: `Settings.json` 의 `apiUrl` 을 적으면 `APIManager` 가 시작(`start`·`start (user restart)`·`start (auto restart)`)·종료(`end (Alt + F4)`)·idle(`move_idle`·`move_idle_timeout`) 로그를 보냅니다. 문구는 [HuliacDev Template README](https://github.com/HuliacDev/Template#사용법-및-설정)에 있습니다.
 - Roslyn: `Assets/Plugins/Roslyn` 은 MCP for Unity 전용이라 Editor 전용으로 설정돼 있습니다. 폴더를 지우고 다시 설치하면 Inspector에서 Editor만 다시 체크합니다.
-- 단축키(템플릿 기본): `D` 로그 뷰어, `I` 런타임 인스펙터, `M` 마우스 커서 표시, `F` 창 포커스 복구(와 항상 위, Alt+F4 재시작) 끄기/켜기(화면 위쪽에 상태와 자동 재시작 감시 상태를 2초 동안 표시)
+- 단축키(템플릿 기본): `D` 로그 뷰어, `I` 런타임 인스펙터, `M` 마우스 커서 표시/숨김(누를 때마다 화면 위쪽에 `Mouse cursor SHOWN`·`HIDDEN` 을 2초 동안 표시), `F` 창 포커스 복구(와 항상 위, Alt+F4 재시작) 끄기/켜기(화면 위쪽에 상태와 자동 재시작 감시 상태를 2초 동안 표시)
 - 다국어: 없음

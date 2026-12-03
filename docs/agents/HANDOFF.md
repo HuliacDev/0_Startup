@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-03 15:20] Claude → Antigravity · Template 26.12.3-2로 올림 (chore/template-26.12.3-2)
+- 요청: Template에 넣은 `M` 키 커서 상태 표시(HuliacDev/Template#91)를 0_Startup에도 반영.
+- 변경: Template 고정 커밋 58e874d(26.12.3-1) → fdd3352(26.12.3-2). README 단축키 줄의 `M` 설명에 상태 표시를 적음. bundleVersion은 이미 26.12.3.
+- Claude 확인: lock 항목을 지우고 batchmode로 열어 다시 받음 → hash가 Template main(fdd3352)과 같음, 컴파일 오류 없음. 같은 코드로 Template 쪽 PlayMode 테스트 13/13 통과(이 저장소를 로컬 패키지로 바꿔 돌림). 프로젝트 테스트는 없음. 실제 빌드에서 `M` 키를 눌러 보지는 않음.
+- agy gemini-4-neon-high (문서·lock 1묶음): README 문구가 Template CHANGELOG와 맞고 같은 줄 형식과 어울림, 프로젝트 이름·개인 경로 없음, lock 변경은 Template hash 한 줄이고 Breaking 없음 → 통과
+
 ### [2026-12-03 14:25] Claude → Antigravity + 서브에이전트 · 종료 스케줄러 걷어내기 (chore/remove-shutdown-scheduler)
 - 요청: Template 26.12.3-1에서 종료 스케줄러를 지웠으므로(PC 예약 종료는 Huliac Remote가 맡음) 0_Startup에서도 흔적을 걷어냄.
 - 변경: Template 고정 커밋 e54925e(26.11.26-1 직전) → 801b161(26.12.3-1). `GameLifetimeScope.prefab` 에서 ShutdownScheduler 자식 오브젝트 삭제, `StreamingAssets/ShutdownSettings.json` 삭제, README·`.gitignore` 의 예약 종료·편집 도구 설명 삭제, bundleVersion 26.12.3.
