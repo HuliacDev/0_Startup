@@ -126,10 +126,6 @@ InitTestScene*.unity*
 /Assets/StreamingAssets/build_info
 /Assets/StreamingAssets/build_info.meta
 
-# ShutdownScheduleEditor build output (exceeds GitHub's 100MB file limit; rebuild via Tools menu)
-/Assets/StreamingAssets/ShutdownScheduleEditor.exe
-/Assets/StreamingAssets/ShutdownScheduleEditor.exe.meta
-
 # Unity directory monitor sync temp files
 ~UnityDirMonSyncFile~*
 
