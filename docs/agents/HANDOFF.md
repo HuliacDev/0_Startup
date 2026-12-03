@@ -4,6 +4,16 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-03 14:25] Claude → Antigravity + 서브에이전트 · 종료 스케줄러 걷어내기 (chore/remove-shutdown-scheduler)
+- 요청: Template 26.12.3-1에서 종료 스케줄러를 지웠으므로(PC 예약 종료는 Huliac Remote가 맡음) 0_Startup에서도 흔적을 걷어냄.
+- 변경: Template 고정 커밋 e54925e(26.11.26-1 직전) → 801b161(26.12.3-1). `GameLifetimeScope.prefab` 에서 ShutdownScheduler 자식 오브젝트 삭제, `StreamingAssets/ShutdownSettings.json` 삭제, README·`.gitignore` 의 예약 종료·편집 도구 설명 삭제, bundleVersion 26.12.3.
+- Claude 확인: Unity MCP(HTTP 8080)로 강제 새로 고침 → lock이 801b161로 고정, 콘솔 오류 없음. Play 모드에서 오류·경고 없이 매니저 초기화 로그 확인. 프로젝트 테스트는 없음.
+- 서브에이전트 (프리팹·패키지 1묶음): 프리팹 fileID 참조 무결성·지운 스크립트 guid 남은 참조 없음, lock 변경은 Template hash 한 줄 → 통과
+- agy gemini-4-neon-high (문서 1묶음):
+  - 지운 기능 설명·깨진 링크 → 지적: README 기술 스택에 '자동 종료'가 남음 → 고침. 재확인 통과
+  - 바뀐 문장 정확성, 프로젝트 이름·개인 경로 없음 → 통과
+- 남은 것: 로컬 `StreamingAssets/ShutdownScheduleEditor.exe`(git 제외 파일)는 휴지통으로 보냄. Template `.gitignore` 공통 부분을 이 저장소에 맞추는 일은 Template 쪽에서 따로 함.
+
 ### [2026-12-01 15:25] Claude → Antigravity · .gitignore에 IDE·OS 생성 파일 추가 (chore/gitignore-ide-os-files)
 - 요청: Rider 외 IDE·OS가 만드는 파일 중 빠진 것을 .gitignore에 넣기.
 - 변경: `.vscode/`, `*.code-workspace`, `.cursor/`, `.cursorignore`, `.windsurf/` 와 OS 생성 파일(`[Tt]humbs.db`, `[Dd]esktop.ini`, `.DS_Store`) 추가.
