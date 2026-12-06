@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-06 12:30] Claude · Template 26.12.6-9로 올림 (chore/template-26.12.6-9)
+- 요청: "startup 프로젝트도 템플릿 버전 높여서 푸시해".
+- 변경: `packages-lock.json` 고정 커밋 fdd3352(26.12.3-2) → 14a4f2e(26.12.6-9). README 공통 코드 줄의 "Video 매니저"를 영상 재생기(`MediaPlayer`·`MediaPlaylist`)로 바꿈(`VideoManager` 는 26.12.6-7에서 지워짐). Player Settings Version 26.12.3 → 26.12.6.
+- Claude 확인: 그 사이 Breaking(`VideoManager` 제거, `Movie*` → `Media*`, `UIManager.SetVideo` 변경)은 0_Startup 코드·씬이 쓰지 않음(코드 검색, 옛 스크립트 GUID 씬 검색). lock 항목을 지우고 batchmode로 열어 새 커밋으로 받고 컴파일 오류 없음 확인. 바뀐 것이 lock·문구·버전뿐이라 리뷰는 맡기지 않음.
+- 남은 것: 추적되지 않는 `Assets/StreamingAssets/ShutdownScheduleEditor.exe`(2026-09, 약 160MB, 예전 종료 스케줄러 빌드 결과)가 남아 있어 지우지 않고 둠.
+
 ### [2026-12-03 15:20] Claude → Antigravity · Template 26.12.3-2로 올림 (chore/template-26.12.3-2)
 - 요청: Template에 넣은 `M` 키 커서 상태 표시(HuliacDev/Template#91)를 0_Startup에도 반영.
 - 변경: Template 고정 커밋 58e874d(26.12.3-1) → fdd3352(26.12.3-2). README 단축키 줄의 `M` 설명에 상태 표시를 적음. bundleVersion은 이미 26.12.3.

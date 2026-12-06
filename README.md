@@ -16,7 +16,7 @@
 - 렌더 파이프라인: URP 14 (UI 위주 성능 설정 URP-Performant, 카메라 후처리 꺼짐. 3D를 쓰면 High Fidelity와 후처리를 켭니다)
 - 구조: [VContainer](https://github.com/hadashiA/VContainer)(DI), [UniTask](https://github.com/Cysharp/UniTask)(async), [MessagePipe](https://github.com/Cysharp/MessagePipe)(Pub/Sub), [R3](https://github.com/Cysharp/R3)(리액티브)
 - 유틸: [ZLogger](https://github.com/Cysharp/ZLogger)(로깅), [ZString](https://github.com/Cysharp/ZString)(문자열), [DOTween](https://dotween.demigiant.com/)(트윈)
-- 공통 코드: [HuliacDev Template](https://github.com/HuliacDev/Template)(`com.huliacdev.template`) — GameManagerBase, 무입력 복귀, 창 포커스 복구, 자동 재시작, UI·Fade·Sound·Video 매니저, API·Arduino 매니저, 로그 보관
+- 공통 코드: [HuliacDev Template](https://github.com/HuliacDev/Template)(`com.huliacdev.template`) — GameManagerBase, 무입력 복귀, 창 포커스 복구, 자동 재시작, UI·Fade·Sound 매니저, 영상 재생기(`MediaPlayer`·`MediaPlaylist`, FFmpeg로 WebM·HAP 포함), API·Arduino 매니저, 로그 보관
 - Unity 패키지: Input System, Addressables, TextMeshPro, Timeline, Visual Scripting, Test Framework, Memory Profiler, Profile Analyzer
 - 개발 도구: [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity), [MCP for Unity](https://github.com/CoplayDev/unity-mcp)(Claude Code 연동)
 
