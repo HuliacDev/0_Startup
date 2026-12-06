@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-06 19:43] Claude · Template 26.12.6-14로 올림 (chore/template-26.12.6-14)
+- 요청: "Startup도 템플릿 버전 올려서 푸시하고".
+- 변경: `packages-lock.json` 고정 커밋 14a4f2e(26.12.6-9) → 3e911bd(26.12.6-14). `Settings.json` 에 새 키 `useHardwareDecoding`(false) 추가, README 설정 파일 줄에 영상 하드웨어 디코딩 추가.
+- Claude 확인: 그 사이 Breaking(`FadeManager.FadeOutAsync`·`FadeInAsync` 반환형)은 0_Startup 코드가 쓰지 않음(코드 검색). 새 커밋으로 고정한 뒤 배치 컴파일 오류 0. Template 쪽 변경의 리뷰·테스트는 Template PR(#102~#105)에 있음. lock·설정 한 줄·README 한 줄이라 따로 리뷰를 맡기지 않음.
+- 남은 것: 네이티브 DLL 이 바뀌어(버전 5) 열려 있던 Editor 는 다시 켜야 함.
+
 ### [2026-12-06 12:30] Claude · Template 26.12.6-9로 올림 (chore/template-26.12.6-9)
 - 요청: "startup 프로젝트도 템플릿 버전 높여서 푸시해".
 - 변경: `packages-lock.json` 고정 커밋 fdd3352(26.12.3-2) → 14a4f2e(26.12.6-9). README 공통 코드 줄의 "Video 매니저"를 영상 재생기(`MediaPlayer`·`MediaPlaylist`)로 바꿈(`VideoManager` 는 26.12.6-7에서 지워짐). Player Settings Version 26.12.3 → 26.12.6.

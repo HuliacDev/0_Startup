@@ -5,6 +5,7 @@
   "focusRestoreDelay": 3,
   "focusRestoreRetryInterval": 3,
   "alwaysOnTop": true,
+  "useHardwareDecoding": false,
   "autoRestart": { "enabled": true, "hangRestartSeconds": 30, "restartDelaySeconds": 5 },
   "apiUrl": ""
 }
