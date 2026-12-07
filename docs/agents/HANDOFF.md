@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-07 18:00] Claude · Template 26.12.7-4 반영 (chore/template-26.12.7-4)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 ef0fce0(26.12.7-3) → d09d03f(26.12.7-4). Editor를 켠 채 패키지를 갱신하면 FFmpeg 백엔드 영상이 `Open timed out` 으로 실패하던 것을 열자마자 "Restart the Editor" 오류로 알리는 수정이 들어옴. Breaking·설정 키 변경 없음. Player Settings Version은 이미 26.12.7.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #109).
+
 ### [2026-12-07 13:44] Claude · Template 26.12.7-3 반영 (chore/template-26.12.7-3)
 - 요청: "startup만 템플릿 업데이트 하고 푸시해".
 - 변경: packages-lock.json 고정 커밋 973ed9a(26.12.7-2) → ef0fce0(26.12.7-3). Reporter 스크롤바가 보이지 않던 것(스킨의 텍스처 참조 끊김) 수정이 들어옴. Breaking·설정 키 변경 없음. Player Settings Version은 이미 26.12.7.
