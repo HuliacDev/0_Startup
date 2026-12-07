@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-07 10:15] Claude · Template 26.12.7-2 반영 (chore/template-26.12.7-2)
+- 요청: 새 Template(26.12.7-2)을 프로젝트에 반영.
+- 변경: packages-lock.json 고정 커밋 3e911bd(26.12.6-14) → 973ed9a(26.12.7-2). `ArduinoManager` 수신 줄 유실·`Send` 메인 스레드 멈춤·`RebootDeviceAsync` 리셋 수정이 들어옴. Breaking·설정 키 변경 없음. Player Settings Version 26.12.7.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 과 버전만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰와 보드 확인은 Template PR #106·#107).
+
 ### [2026-12-06 19:43] Claude · Template 26.12.6-14로 올림 (chore/template-26.12.6-14)
 - 요청: "Startup도 템플릿 버전 올려서 푸시하고".
 - 변경: `packages-lock.json` 고정 커밋 14a4f2e(26.12.6-9) → 3e911bd(26.12.6-14). `Settings.json` 에 새 키 `useHardwareDecoding`(false) 추가, README 설정 파일 줄에 영상 하드웨어 디코딩 추가.
