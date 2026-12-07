@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-07 20:20] Claude · Template 26.12.7-6 반영 (chore/template-26.12.7-6)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 ef9e1c3(26.12.7-5) → 245d5d9(26.12.7-6). 옵션 패널 증감 항목의 숫자를 눌러 키보드로 직접 입력할 수 있게 됨. 이 저장소 코드는 고칠 것 없음.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #111).
+
 ### [2026-12-07 19:10] Claude · Template 26.12.7-5 반영 (chore/template-26.12.7-5)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 d09d03f(26.12.7-4) → ef9e1c3(26.12.7-5). 운영자가 `O` 키로 여는 옵션 패널(Settings.json 값 편집 뒤 저장·재시작, 프로젝트는 `GameManagerBase.ConfigureOptions` 로 탭·항목 추가)이 들어옴. 이 저장소 코드는 `O` 키를 쓰지 않아 고칠 것 없음.
