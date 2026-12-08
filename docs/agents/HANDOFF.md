@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-08 12:10] Claude · Template 26.12.8-2 반영 (chore/template-26.12.8-2)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 24c4919(26.12.8-1) → e83e655(26.12.8-2). 옵션 패널 탭에 글자 입력 칸(`AddInput`)·가린 키 칸(`AddSecretInput`)·그림 미리보기(`AddPreview`)를 넣을 수 있고, 글자를 적는 중에는 D·I·M·F·O 단축키를 쓰지 않음(`TextInputFocus`). 이 저장소 코드는 고칠 것 없음. Player Settings Version 26.12.8(지난 반영에서 올리지 않았던 것).
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #113).
+
 ### [2026-12-08 11:00] Claude · Template 26.12.8-1 반영 (chore/template-26.12.8-1)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 245d5d9(26.12.7-6) → 24c4919(26.12.8-1). 옵션 패널 프로젝트 탭에 서브 탭(`OptionsTab.AddSubTab`)을 넣을 수 있고, 탭이 많으면 탭 줄을 좌우로 넘김. 이 저장소 코드는 고칠 것 없음.
