@@ -4,6 +4,11 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-12 02:17] Claude · Template 패키지 26.12.12-1 반영 (chore/template-26.12.12-1)
+- 변경: packages-lock.json 고정 커밋 e9b32f1(26.12.8-3) → d164b5a(26.12.12-1), Player Settings Version 26.12.12. 깨지는 변경과 설정 키 변경 없음.
+- Claude 확인: Unity 배치로 새 커밋 고정, 컴파일 오류 0. 머지 전 같은 Template 코드를 이 저장소의 사본에서 PlayMode 전체 329/329로 확인함.
+- 대신 검증: 잠금 파일과 버전만 바뀌어 따로 리뷰하지 않음. Template 쪽 리뷰 기록은 Template 저장소의 HANDOFF에 있음.
+
 ### [2026-12-08 12:00] Claude · Template 26.12.8-3 반영 (chore/template-26.12.8-3)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 e83e655(26.12.8-2) → e9b32f1(26.12.8-3). 옵션 패널 Settings 탭의 `apiUrl` 을 글자 칸으로 고침.
