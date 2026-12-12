@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-12 13:05] Claude · Template 26.12.12-4 반영 (chore/template-26.12.12-4)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 a39ab9b(26.12.12-3) → dd97e9f(26.12.12-4). 재생기가 꺼져 있는 동안 영상 열기 시간 제한을 세지 않음, 여는 중 파괴되면 예외 없이 false.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #118).
+
 ### [2026-12-12 03:58] Claude · Template 26.12.12-3 반영 (chore/template-26.12.12-3)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 23e21cf(26.12.12-2) → a39ab9b(26.12.12-3). Unity 백엔드 영상을 껐다 켜면 멈추던 것과, Unity 백엔드 영상을 닫은 직후 FFmpeg 백엔드를 처음 열면 Editor가 꺼지던 것 수정.
