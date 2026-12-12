@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-12 14:50] Claude · Template 26.12.12-6 반영 (chore/template-26.12.12-6)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 3bac8b0(26.12.12-5) → 2c02609(26.12.12-6). 켜진 적 없이 파괴된 영상 재생기 정리, 컴포넌트가 꺼진 채 오브젝트를 껐다 켜도 Unity 백엔드가 다시 준비.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #120).
+
 ### [2026-12-12 14:20] Claude · Template 26.12.12-5 반영 (chore/template-26.12.12-5)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 dd97e9f(26.12.12-4) → 3bac8b0(26.12.12-5). 컴포넌트만 꺼진 Unity 백엔드 영상도 열기 시간 제한을 셈, 켜진 적 없는 재생 목록이 여는 중 파괴돼도 예외 없음.
