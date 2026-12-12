@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-12 16:55] Claude · Template 26.12.12-7 반영 (chore/template-26.12.12-7)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 2c02609(26.12.12-6) → 5c0154b(26.12.12-7). `ApiManagerBase` 의 idle·외부 API 로그 메서드가 대기열에 넣고 바로 돌아옴(로그 서버가 503이거나 응답하지 않아도 호출한 쪽이 멈추지 않음, 호출 순서대로 전송).
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0. 이 저장소 코드에는 바뀐 로그 메서드·`wantsToQuit` 처리기를 쓰는 곳이 없음.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #121).
+
 ### [2026-12-12 14:50] Claude · Template 26.12.12-6 반영 (chore/template-26.12.12-6)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 3bac8b0(26.12.12-5) → 2c02609(26.12.12-6). 켜진 적 없이 파괴된 영상 재생기 정리, 컴포넌트가 꺼진 채 오브젝트를 껐다 켜도 Unity 백엔드가 다시 준비.
