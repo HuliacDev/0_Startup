@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-14 12:30] Claude · Template 26.12.14-1 반영 (chore/template-26.12.14-1)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 9513833(26.12.13-2) → 9a7da29(26.12.14-1). 옵션 패널 증감·슬라이더 값이 보이는 자릿수로 반올림돼 저장됨. 이 저장소는 `AddStepper`·`AddSlider` 를 직접 쓰지 않아 Breaking(step 0.01 미만) 해당 없음.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0. 런타임 코드가 바뀌어 Player Settings Version 26.12.14.
+- 검증: lock·버전만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #124).
+
 ### [2026-12-13 10:50] Claude · Template 26.12.13-2 반영 (chore/template-26.12.13-2)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 e8ed772(26.12.13-1) → 9513833(26.12.13-2). Preferences > HuliacDev Build 에 임시 빌드 폴더 칸(비우면 %TEMP%). 이 PC에 남아 있던 추적되지 않는 `Assets/StreamingAssets/ShutdownScheduleEditor.exe`(+meta)와 예전 `Build/` 안의 종료 스케줄러 파일은 사용자 요청으로 휴지통으로 보냄(git 변경 없음).
