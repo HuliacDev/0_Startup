@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-13 10:50] Claude · Template 26.12.13-2 반영 (chore/template-26.12.13-2)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 e8ed772(26.12.13-1) → 9513833(26.12.13-2). Preferences > HuliacDev Build 에 임시 빌드 폴더 칸(비우면 %TEMP%). 이 PC에 남아 있던 추적되지 않는 `Assets/StreamingAssets/ShutdownScheduleEditor.exe`(+meta)와 예전 `Build/` 안의 종료 스케줄러 파일은 사용자 요청으로 휴지통으로 보냄(git 변경 없음).
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0. 에디터 설정만 바뀌어 Player Settings Version 은 그대로.
+- 검증: lock 만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #123).
+
 ### [2026-12-13 09:20] Claude · Template 26.12.13-1 반영 (chore/template-26.12.13-1)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 5c0154b(26.12.12-7) → e8ed772(26.12.13-1). `Build > Windows Build` 가 보관·복사할 곳이 있으면 임시 폴더에서 빌드하고 끝나면 지움(프로젝트 루트에 `Build/` 가 남지 않음).
