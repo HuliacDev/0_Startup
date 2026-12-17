@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-17 12:20] Claude · Template 26.12.17-2 반영 (chore/template-26.12.17-2)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 f3c0cde(26.12.17-1) → f450e1e(26.12.17-2). 영상 재생기(`MediaPlayer`·`MediaPlaylist`) 소리가 씬에 `SoundManager` 가 있으면 기본 `Video` 카테고리의 볼륨·출력 장치를 따름(옵션 패널 Sound 서브 탭에 Video 줄이 생김). 이 저장소의 씬은 `MediaPlayer`·`SoundManager` 를 쓰지 않아 고칠 곳 없음, Settings.json 새 키 없음.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0. Player Settings Version 은 이미 26.12.17.
+- 검증: lock만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #126).
+
 ### [2026-12-17 10:40] Claude · Template 26.12.17-1 반영 (chore/template-26.12.17-1)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 9a7da29(26.12.14-1) → f3c0cde(26.12.17-1). Settings.json 에 전체 볼륨 `masterVolume`·카테고리별 볼륨과 출력 장치 `soundCategories`·`sounds[].category` 를 쓸 수 있고(생략하면 지금과 같음), 옵션 패널 Settings 탭이 역할별 서브 탭으로 나뉨. Breaking(`SoundManager` AudioSource가 자식 오브젝트로, `SettingsTab` 항목은 Project 서브 탭)은 이 저장소 코드에 쓰는 곳이 없어 해당 없음. 새 DLL `HuliacAudio.dll` 이 들어오므로 이 프로젝트를 Editor로 열어 둔 PC는 다시 켬.
