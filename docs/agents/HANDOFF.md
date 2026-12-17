@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-17 10:40] Claude · Template 26.12.17-1 반영 (chore/template-26.12.17-1)
+- 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
+- 변경: packages-lock.json 고정 커밋 9a7da29(26.12.14-1) → f3c0cde(26.12.17-1). Settings.json 에 전체 볼륨 `masterVolume`·카테고리별 볼륨과 출력 장치 `soundCategories`·`sounds[].category` 를 쓸 수 있고(생략하면 지금과 같음), 옵션 패널 Settings 탭이 역할별 서브 탭으로 나뉨. Breaking(`SoundManager` AudioSource가 자식 오브젝트로, `SettingsTab` 항목은 Project 서브 탭)은 이 저장소 코드에 쓰는 곳이 없어 해당 없음. 새 DLL `HuliacAudio.dll` 이 들어오므로 이 프로젝트를 Editor로 열어 둔 PC는 다시 켬.
+- Claude 확인: Unity 배치로 새 커밋 고정 확인, 컴파일 오류 0. 런타임 코드가 바뀌어 Player Settings Version 26.12.17.
+- 검증: lock·버전만 바뀌어 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #125).
+
 ### [2026-12-14 12:30] Claude · Template 26.12.14-1 반영 (chore/template-26.12.14-1)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 9513833(26.12.13-2) → 9a7da29(26.12.14-1). 옵션 패널 증감·슬라이더 값이 보이는 자릿수로 반올림돼 저장됨. 이 저장소는 `AddStepper`·`AddSlider` 를 직접 쓰지 않아 Breaking(step 0.01 미만) 해당 없음.
