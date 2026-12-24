@@ -4,6 +4,12 @@ Claude가 Antigravity(agy)와 리뷰 서브에이전트에 맡긴 검증 기록.
 
 ---
 
+### [2026-12-24 18:00] Claude · Template 26.12.24-1 반영, 타이틀 패널 추가 (chore/template-26.12.24-1)
+- 요청: 대기화면에서 `move_idle_timeout` 로그가 나가지 않게 하는 기능을 새 프로젝트 틀에도 미리 적용.
+- 변경: packages-lock.json 고정 커밋 55c9ddf(26.12.21-8) → ad86253(26.12.24-1). 첫 씬 `0_Idle` 에 `Canvas/TitlePanel`(빈 패널, `IdleScreen`)을 넣고 README에 쓰는 법을 적음.
+- Claude 확인: Unity 배치로 새 커밋 고정과 컴파일 오류 0 확인. `resetTime` 을 3초로 잠시 줄여 Play해, 타이틀에서 9초 동안 타임아웃이 없고, 패널을 끄면 3초 뒤 타임아웃되어 첫 화면으로 돌아와 다시 멈추는 것을 로그로 확인(설정값은 되돌림).
+- 검증: 씬에 빈 패널만 더해 따로 리뷰하지 않음(패키지 쪽 리뷰는 Template PR #138).
+
 ### [2026-12-17 12:20] Claude · Template 26.12.17-2 반영 (chore/template-26.12.17-2)
 - 요청: Template 을 고친 뒤에는 늘 이 저장소의 Template 버전도 올려 push.
 - 변경: packages-lock.json 고정 커밋 f3c0cde(26.12.17-1) → f450e1e(26.12.17-2). 영상 재생기(`MediaPlayer`·`MediaPlaylist`) 소리가 씬에 `SoundManager` 가 있으면 기본 `Video` 카테고리의 볼륨·출력 장치를 따름(옵션 패널 Sound 서브 탭에 Video 줄이 생김). 이 저장소의 씬은 `MediaPlayer`·`SoundManager` 를 쓰지 않아 고칠 곳 없음, Settings.json 새 키 없음.
